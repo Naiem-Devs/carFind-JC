@@ -1,0 +1,749 @@
+/*
+======================
+For - Big - Screen
+======================
+*/
+
+@media screen and (min-width: 1900px) {
+}
+
+/*
+=======================
+For - Dextop - Screen
+=======================
+*/
+
+@media screen and (min-width: 1400px) and (max-width: 1439px) {
+}
+
+/*
+====================================
+For -  Leptop/Mini Desktop - Screen
+====================================
+*/
+
+@media screen and (min-width: 1200px) and (max-width: 1399px) {
+   .page-content-wrapper,
+   .footer-content-menu {
+      padding: 0 20px;
+      max-width: 1120px;
+   }
+
+   .header-logo-content h3 {
+      font-size: 15px;
+   }
+
+   .header-search-div input {
+      padding-right: 40px;
+      width: 305px;
+      padding-left: 10px;
+   }
+
+   /* 
+    =====================
+    page2.html
+    =====================
+    */
+
+   .car-slider-overview-area {
+      margin-top: 155px !important;
+   }
+
+   /* 
+    ======================
+    page3.html
+    ======================
+    */
+
+   .mazda__image__box .more__details__box {
+      width: 90%;
+      max-width: 400px;
+   }
+
+   .hover__open__list2 {
+      min-width: 223px;
+      left: 20%;
+      top: initial;
+      bottom: 30px;
+      transform: none;
+   }
+
+   .hover__open__list2::after {
+      width: 10px;
+      height: 10px;
+      left: 15%;
+   }
+
+   .mazda-area {
+      margin-top: 175px !important;
+   }
+}
+
+/*
+=============================
+For - Mini - Leptop - Screen
+=============================
+*/
+
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+   .page-content-wrapper,
+   .footer-content-menu {
+      padding: 0 20px;
+      max-width: 960px;
+   }
+
+   .header-area .btn-shape {
+      height: 32px;
+      font-size: 13px;
+      padding: 0 17px;
+   }
+
+   .text-base-sm {
+      font-size: 13px;
+   }
+
+   .link__content {
+      width: 100%;
+      margin-bottom: 40px;
+   }
+
+   /* 
+    =====================
+    page2.html
+    =====================
+    */
+
+   .car-slider-overview-area {
+      margin-top: 155px !important;
+   }
+
+   .car__cuples__btn__area ul li button {
+      width: 140px;
+   }
+
+   /* 
+    ======================
+    page3.html
+    ======================
+    */
+
+   .mazda__image__box .more__details__box {
+      width: 100%;
+      max-width: 400px;
+   }
+
+   .hover__open__list2 {
+      min-width: 213px;
+      left: 92%;
+      top: 34px;
+      /*! bottom: 30px; */
+      /*! transform: none; */
+   }
+
+   .hover__open__list2::after {
+      width: 10px;
+      height: 10px;
+      left: 15%;
+   }
+
+   .mazda-area {
+      margin: 145px 0 0 !important;
+   }
+
+   .mazda__image__box {
+      padding: 30px 0 0;
+   }
+
+   .mazda__image__box .mazda__image {
+      width: auto;
+      max-width: 200px;
+   }
+}
+
+/*
+=======================
+For - Ipad - Screen
+=======================
+*/
+@media (max-width: 991px) {
+   .carfind-aside {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background-color: #fff;
+      transition: all 0.3s;
+      padding-top: 30px;
+      z-index: 999;
+   }
+   .carfind-aside-wrapper {
+      overflow: auto;
+      max-height: 500px;
+      transition: all 0.3s;
+   }
+}
+@media screen and (min-width: 768px) and (max-width: 991px) {
+   .page-content-wrapper {
+      padding: 0 20px;
+      max-width: 720px;
+      margin: 0 auto;
+   }
+
+.about__list__box {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    margin-bottom: 40px;
+}
+
+   .car__image img {
+      width: auto;
+   }
+
+   .footer-content-menu {
+      padding: 0 20px;
+      max-width: 720px;
+      margin: 0 auto;
+   }
+
+   .link__content {
+      width: 100%;
+      margin-bottom: 50px;
+   }
+
+   /* 
+    --------------------
+    car-overview-area
+    --------------------
+    */
+
+   .car-overview-area {
+      margin-top: 116px !important;
+   }
+
+   .sticky-car-list {
+      top: 110px;
+      height: 33px;
+   }
+
+   .car-title-link a {
+      padding-right: 0 !important;
+   }
+
+   /* 
+    =====================
+    page2.html
+    =====================
+    */
+
+   .showing__car__div {
+      /*! height: 400px; */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 30px 0 0;
+   }
+
+   .product__image__area {
+      display: flex;
+      gap: 10px;
+   }
+
+   .product__image__area img {
+      width: 100%;
+      object-fit: contain;
+   }
+
+   .brodcamp-area {
+      margin-bottom: 10px !important;
+   }
+
+   .car__cuples__btn__area ul li button {
+      width: 150px;
+   }
+
+   .side__drag__content__div {
+      max-width: 500px;
+      margin: 40px auto 0;
+   }
+
+   /* 
+    ======================
+    page3.html
+    ======================
+    */
+
+   .mazda__image__box {
+      padding: 80px 0 0;
+   }
+
+   .mazda__image__box .mazda__image {
+      width: auto;
+      max-width: 200px;
+   }
+
+   .mazda__image__box .more__details__box {
+      width: 100%;
+      max-width: 400px;
+   }
+
+   /* 
+    ======================
+    page4.html
+    ======================
+    */
+
+   .sticky-feature-list {
+      top: 107px;
+   }
+
+   .table__sticky__div {
+      top: 107px;
+   }
+
+   .home-page-body .sticky-car-list {
+      top: 106px;
+   }
+
+   .hover__open__list li a,
+   .hover__open__list2 li {
+      font-size: 12px;
+      padding: 4px 18px !important;
+   }
+
+   .hover__open__list2 {
+      min-width: 223px;
+      left: 20%;
+      top: 30px;
+      bottom: initial;
+      transform: none;
+   }
+
+   .hover__open__list2::after {
+      width: 10px;
+      height: 10px;
+      left: 15%;
+      top: -6px;
+      bottom: initial;
+      transform: translateX(-50%) rotate(-405deg);
+   }
+
+   .car__details__table tr td:nth-child(3) {
+      display: none;
+   }
+
+   .carfind-aside-link {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 40px;
+      row-gap: 20px;
+      justify-content: space-between;
+      max-width: 400px;
+      margin: 0 auto;
+      padding: 40px 0 0;
+   }
+
+   .carfind-aside-link2 {
+      display: block;
+   }
+
+   .carfind-aside-link > ul {
+      width: 40%;
+      padding-top: 0 !important;
+   }
+
+   .carfind-aside-link2 > ul {
+      padding-bottom: 20px !important;
+   }
+
+   .title__ul {
+      width: 100% !important;
+   }
+
+   .carfind-aside-link > .row {
+      padding-left: 0 !important;
+   }
+
+   .carfind-aside-link > .row > div {
+      text-align: center;
+   }
+
+   .mazda__flex__inr__area .more__details__box {
+      width: 400px;
+      max-width: none;
+   }
+
+   .carfind-aside-link2 .title__ul li {
+      text-align: start !important;
+   }
+
+   .suggestion-box li {
+      text-align: start;
+      font-size: 12px;
+      padding: 5px 10px;
+   }
+}
+
+/*
+=======================
+For - Mobile - Screen
+=======================
+*/
+
+@media screen and (max-width: 767px) {
+   .page-content-wrapper {
+      padding: 0 20px;
+      max-width: 540px;
+      margin: 0 auto;
+   }
+
+   .text-xl {
+      font-size: 16px;
+   }
+
+   /* 
+    --------------------
+    car-overview-area
+    --------------------
+    */
+
+   .car-overview-area {
+      margin-top: 116px !important;
+   }
+
+   .sticky-car-list {
+      top: 110px;
+      height: 33px;
+   }
+
+   .sticky-car-list > div {
+      padding: 0;
+   }
+
+   .sticky-car-list > div .text-base-sm {
+      font-size: 14px;
+   }
+
+   .car__checked__content .text-base {
+      font-size: 14px;
+      color: var(--black-colour);
+   }
+
+   .car__checked__content .text-sm {
+      font-size: 12px;
+      padding-bottom: 0 !important;
+      line-height: 1;
+   }
+
+   .car__image img {
+      font-size: 12px;
+      padding-bottom: 0 !important;
+      line-height: 1;
+      height: 100px;
+   }
+
+   /* 
+    -------------------
+    footer-area
+    -------------------
+    */
+
+   .footer-area .footer-content-menu {
+      padding: 0 20px;
+   }
+
+   .footer-content li {
+      margin: 0 0 10px;
+   }
+
+   .footer-content li p {
+      line-height: 1.3 !important;
+   }
+
+   .link__content {
+      width: 100%;
+   }
+
+   .car-title-link a {
+      padding-right: 0 !important;
+   }
+
+   /* modal */
+
+   .details-modal-head h2 {
+      font-size: 21px;
+   }
+
+   .modal__close__btn {
+      position: absolute;
+      right: 0;
+      top: -30px;
+   }
+
+   /* 
+    =====================
+    page2.html
+    =====================
+    */
+
+   .showing__car__div {
+      /*! height: 309px; */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+   }
+
+   .product__image__area {
+      display: flex;
+      gap: 10px;
+   }
+
+   .product__image__area img {
+      width: 100%;
+      object-fit: contain;
+   }
+
+   .brodcamp-area {
+      margin-bottom: 10px !important;
+   }
+
+   /* car__cuples__btn__area */
+
+   .title___btn___text {
+      top: 107px;
+   }
+
+   /* 
+    ======================
+    page3.html
+    ======================
+    */
+
+   .video__wrapper {
+      margin-top: 30px;
+   }
+
+   .video__wrapper img {
+      padding-top: 0;
+   }
+
+   .mazda__image__box {
+      padding: 10px 0 0;
+   }
+
+   .mazda__image__box .mazda__image {
+      width: auto;
+      max-width: 200px;
+   }
+
+   .mazda__image__box .more__details__box {
+      width: 100%;
+      max-width: 400px;
+   }
+
+   /* 
+    ======================
+    page4.html
+    ======================
+    */
+
+   .sticky-feature-list {
+      top: 107px;
+   }
+
+   .selected__btn__inr__div .btn-shape {
+      width: 150px;
+      margin-top: 40px;
+      padding: 0 5px;
+   }
+
+   .selection__pdng__row {
+      padding: 0;
+   }
+
+   .nice-select .list {
+      width: 150px;
+   }
+
+   .table__sticky__div {
+      top: 105px;
+   }
+
+   .body-vehicles-area .text-xxl {
+      font-size: 25px;
+   }
+
+   .social__list__div {
+      gap: 30px;
+   }
+
+   .main__drag__div,
+   .more__details__box {
+      max-width: 380px;
+      margin-left: auto;
+      margin-right: auto;
+      margin-top: 40px;
+   }
+
+   .home-page-body .sticky-car-list {
+      top: 106px;
+   }
+
+   .hover__open__list li a,
+   .hover__open__list2 li {
+      font-size: 12px;
+      padding: 4px 18px !important;
+   }
+
+   .hover__open__list2 {
+      min-width: 223px;
+      left: 20%;
+      top: 30px;
+      bottom: initial;
+      transform: none;
+   }
+
+   .hover__open__list2::after {
+      width: 10px;
+      height: 10px;
+      left: 15%;
+      top: -6px;
+      bottom: initial;
+      transform: translateX(-50%) rotate(-405deg);
+   }
+
+   .heart__content {
+      font-size: 12px;
+   }
+
+   .car-slider-content {
+      padding: 20px 0 20px;
+   }
+
+   .car-slider-content .pt-4 {
+      padding-top: 10px !important;
+   }
+
+   .car__details__table tr td img {
+      width: 140px;
+   }
+
+   .car__details__table tr td:first-child,
+   .car__details__table tr td:nth-child(2),
+   .car__details__table tr td:nth-child(3),
+   .car__details__table tr th:first-child,
+   .car__details__table tr th:nth-child(2),
+   .car__details__table tr th:nth-child(3) {
+      display: none !important;
+   }
+   .car__details__table.big tr td:not(:nth-child(6)):not(:nth-child(7)),
+   .car__details__table.big tr th:not(:nth-child(6)):not(:nth-child(7)) {
+      /* display: none !important; */
+   }
+   .cardfind-body .scrollToTopBtn {
+      display: none;
+   }
+
+   .car-details-flex > div {
+      padding: 0 10px !important;
+   }
+
+   .inr__td {
+      font-size: 12px;
+   }
+
+   .car__details__table tr td.large__td {
+      display: block !important;
+   }
+
+   .large__td .text-xxl {
+      font-size: 16px;
+   }
+
+   .carfind-aside-link {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 40px;
+      row-gap: 20px;
+      justify-content: space-between;
+      max-width: 400px;
+      margin: 0 auto;
+      padding: 40px 20px 0;
+   }
+   .carfind-aside-link > ul {
+      width: 40%;
+      padding-top: 0 !important;
+   }
+
+   .title__ul {
+      width: 100% !important;
+   }
+
+   .carfind-aside-link > .row {
+      padding-left: 0 !important;
+   }
+
+   .carfind-aside-link > .row > div {
+      text-align: center;
+   }
+
+   .suggestion-box li {
+      text-align: start;
+      font-size: 12px;
+      padding: 5px 10px;
+   }
+}
+
+@media screen and (min-width: 576px) and (max-width: 767px) {
+}
+
+@media screen and (max-width: 450px) {
+   .sticky-car-list > div .text-base-sm {
+      font-size: 11px;
+   }
+
+   .car__image img {
+      width: 100%;
+      padding-top: 0;
+   }
+
+   .car__checked__content .text-base {
+      font-size: 12px;
+   }
+
+   .car__checked__content .text-sm {
+      font-size: 10px;
+      padding-bottom: 0 !important;
+      line-height: 1;
+   }
+
+   .car__cuples__btn__area ul li button {
+      width: 150px;
+   }
+
+   .sm-header-area .btn-shape {
+      font-size: 12px;
+      padding: 0 12px;
+   }
+
+   .car__cuples__btn__area .w-max-content {
+      font-size: 16px;
+   }
+
+   .brodcamp-area .text-base-sm {
+      font-size: 13px;
+   }
+
+   .mazda__content__area .nice-select {
+      font-size: 12px;
+   }
+
+   .mazda__content__area .nice-select .option {
+      font-size: 12px;
+   }
+
+   .mazda__content__area .select__close__btn {
+      font-size: 14px !important;
+      left: 6px;
+      top: 8px;
+   }
+}

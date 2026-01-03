@@ -1,0 +1,171 @@
+.nice-select {
+  -webkit-tap-highlight-color: transparent;
+  background-color: #fff;
+  /*! border-radius: 8px; */
+  /*! border: solid 1px #E5E5E5; */
+  box-sizing: border-box;
+  clear: both;
+  cursor: pointer;
+  /*! display: block; */
+  float: left;
+  /*! font-family: inherit; */
+  font-size: 14px;
+  font-weight: normal;
+  outline: none;
+  padding-left: 16px;
+  padding-right: 32px;
+  position: relative;
+  text-align: left !important;
+  -webkit-transition: all 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  white-space: nowrap;
+  width: auto;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  line-height: 16px;
+  /*! font-weight: 600; */
+  color: var(--black-colour);
+  height: 36px;
+  width: 100%;
+  text-align: end !important;
+  display: flex !important;
+  width: 100%;
+  border-bottom: 1px solid #9e9e9e;
+}
+  .nice-select:hover {
+    border-color: #dbdbdb; }
+  .nice-select:active, .nice-select.open, .nice-select:focus {
+    border-color: #999; }
+  .nice-select:after {
+    content: '\f107';
+    pointer-events: none;
+    position: absolute;
+    right: 4px;
+    top: 50%;
+        -ms-transform: translateY(-50%);
+            transform: translateY(-50%);
+    -webkit-transition: translateY(-50%);
+    transition: all 0.15s ease-in-out;
+    height: 20px;
+    width: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Font Awesome 6 Pro';
+    font-size: 16px;
+}
+  .nice-select.open:after {
+    /*! -webkit-transform: rotate(-180deg) translateY(-50%); */
+        /*! -ms-transform: rotate(-180deg) translateY(-50%); */
+            /*! transform: rotate(-180deg) translateY(-50%); */ 
+    top: 0;
+}
+  .nice-select.open .list {
+    opacity: 1;
+    pointer-events: auto;
+    -webkit-transform: scale(1) translateY(0);
+        -ms-transform: scale(1) translateY(0);
+            transform: scale(1) translateY(0); }
+  .nice-select.disabled {
+    border-color: #ededed;
+    color: #999;
+    pointer-events: none; }
+    .nice-select.disabled:after {
+      border-color: #cccccc; }
+  .nice-select.wide {
+    width: 100%; }
+    .nice-select.wide .list {
+      left: 0 !important;
+      right: 0 !important; }
+  .nice-select.right {
+    float: right; }
+    .nice-select.right .list {
+      left: auto;
+      right: 0; }
+  .nice-select.small {
+    font-size: 12px;
+    height: 36px;
+    line-height: 34px; }
+    .nice-select.small:after {
+      height: 4px;
+      width: 4px; }
+    .nice-select.small .option {
+      line-height: 34px;
+      min-height: 34px; }
+  .nice-select .list {
+    background-color: #fff;
+    border-radius: 8px;
+    /*! box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.25); */
+    box-sizing: border-box;
+    margin-top: 4px;
+    opacity: 0;
+    overflow: hidden;
+    padding: 0;
+    pointer-events: none;
+    position: absolute;
+    top: 100%;
+    left: auto;
+    -webkit-transform-origin: 50% 0;
+        -ms-transform-origin: 50% 0;
+            transform-origin: 50% 0;
+    -webkit-transform: scale(0.75) translateY(-21px);
+        -ms-transform: scale(0.75) translateY(-21px);
+            transform: scale(0.75) translateY(-21px);
+    -webkit-transition: all 0.2s cubic-bezier(0.5, 0, 0, 1.25), opacity 0.15s ease-out;
+    transition: all 0.2s cubic-bezier(0.5, 0, 0, 1.25), opacity 0.15s ease-out;
+    z-index: 24; 
+    right: 0;
+    /*! padding: 4px; */
+    width: 192px;
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid rgba(0,0,0,.15);
+    border-radius: .25rem;
+}
+    .nice-select .list:hover .option:not(:hover) {
+      background-color: transparent !important; }
+  .nice-select .option {
+    cursor: pointer;
+    list-style: none;
+    outline: none;
+    text-align: right;
+    -webkit-transition: all 0.2s;
+    transition: all 0.2s;
+    color: #161616;
+    font-size: 14px;
+    /*! font-weight: 600; */
+    line-height: 140%;
+    padding: 4px 24px;
+    /*! border-radius: 8px; */
+    text-align: end;
+    display: flex;
+}
+    .nice-select .option:hover, .nice-select .option.focus, .nice-select .option.selected.focus {
+      background-color: #F8F9FA; 
+      /*! color: #E59F00; */
+}
+    .nice-select .option.selected {
+      /*! font-weight: bold; */ }
+    .nice-select .option.disabled {
+      background-color: transparent;
+      color: #999;
+      cursor: default; }
+
+.no-csspointerevents .nice-select .list {
+  display: none; }
+
+.no-csspointerevents .nice-select.open .list {
+  display: block; }
+
+
+.nice-select.select-big {
+	/*! padding-top: 14px; */
+	/*! padding-bottom: 14px; */
+}
+.nice-select.select-big.open::after {
+	top: 50%;
+}

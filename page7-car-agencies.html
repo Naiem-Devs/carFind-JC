@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<!-- Meta - Setup -->
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+		<meta name="keywords" content="" />
+		<meta name="decription" content="" />
+
+		<!-- Title -->
+		<title>Car-Find - car-agencies</title>
+
+		<!-- Fav - icon -->
+		<link rel="shortcut icon" href="assets/images/fav.png" type="image/x-icon" />
+
+		<!-- font awesome -->
+		<link rel="stylesheet" href="assets/css/fontawesome.min.css" />
+
+		<!-- Animate.css -->
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.3.0/animate.css" />
+		<link rel="stylesheet" type="text/css" href="assets/css/animate.css" />
+
+		<!-- Owl - Carousel - Css -->
+		<link rel="stylesheet" type="text/css" href="assets/css/owl.carousel.min.css" />
+
+		<!-- Bootstrap - Link -->
+		<link rel="stylesheet" type="text/css" href="assets/css/bootstrap.css" />
+
+		<!-- Nice - Select -->
+		<link rel="stylesheet" type="text/css" href="assets/css/nice-select.css" />
+
+		<!-- Jquery UI - For Range -->
+		<link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/smoothness/jquery-ui.css" />
+
+		<!-- Main - Stylesheet -->
+		<link rel="stylesheet" type="text/css" href="assets/style.css" />
+
+		<!-- Responsive -->
+		<link rel="stylesheet" type="text/css" href="assets/css/responsive.css" />
+	</head>
+
+	<body class="cardfind-body">
+		<!-- 
+    -----------------------------------
+    main-area start here
+    -----------------------------------
+    -->
+		<header class="header-area d-none d-lg-block">
+			<div class="container-fluid p-0">
+				<nav class="d-none align-items-center justify-content-between">
+					<div class="header-logo-content d-flex align-items-center">
+						<a href="index.html"><img src="assets/images/logo/carfind-logo-desktop.png" alt="logo" /></a>
+						<h3 class="d-lg-none d-xl-inline-block">האתר הגדול בישראל לעסקאות רכב חדש ואפס ק״מ</h3>
+					</div>
+					<div class="header-search-div">
+						<form action="#">
+									<input id="searchInput" type="text" name="search" placeholder="מצאו את הרכב המתאים לכם במחיר הזול בישראל" required />
+									<button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+									<!-- Clear button (hidden initially) -->
+									<i id="clearBtn" class="fa-light fa-xmark"></i>
+								</form>
+						<!-- Suggestions Dropdown -->
+						<ul id="searchSuggestions" class="suggestion-box" style="display: none; position: absolute; top: 100%; left: 0; right: 0; background: white; z-index: 10; border: 1px solid #ccc; list-style: none; margin: 0; padding: 0">
+							<!-- Suggestions will be dynamically added here -->
+						</ul>
+					</div>
+					<ul class="d-flex align-items-center gap-4">
+						<li>
+							<p class="text-lg" style="cursor: pointer" data-bs-toggle="modal" data-bs-target="#favouritesModal">(<span class="red-colour">0</span>)<span class="ms-1">מועדפים</span></p>
+						</li>
+						<li>
+							<p>
+								<a href="tel:+03-524-5241" class="red-colour tell__a"><i class="fa-solid fa-phone"></i> <span class="text-base ms-1">03-524-5241</span></a>
+								<span class="text-lg red-colour ms-2">יעוץ חינם</span>
+							</p>
+						</li>
+					</ul>
+				</nav>
+
+				<!-- modal-input-area -->
+				<div class="modal-input-area page-content-wrapper">
+					<form action="#">
+						<div class="row g-0">
+							<div class="col-lg-6">
+								<div class="input__btns__div">
+									<input type="text" name="first_name" placeholder="שם" class="ms-1" />
+									<input type="text" name="last_name" placeholder="טלפון" />
+									<button class="btn-shape me-3" type="button" data-bs-toggle="modal" data-bs-target="#detailsModal">צרו איתי קשר</button>
+								</div>
+							</div>
+							<div class="col-lg-6">
+								<div class="input__btns__div text-start">
+									<button class="btn-shape me-3" type="button" data-bs-toggle="modal" data-bs-target="#detailsModal">הצעות מוזלות</button>
+									<button class="btn-shape me-3" type="button" data-bs-toggle="modal" data-bs-target="#detailsModal">התראת מבצעים והשקות</button>
+									<button class="btn-shape me-3" type="button" data-bs-toggle="modal" data-bs-target="#detailsModal">נסיעת מבחן</button>
+								</div>
+							</div>
+						</div>
+					</form>
+				</div>
+			</div>
+		</header>
+
+		<!-- sm-header-area start here -->
+		<div class="sm-header-area d-block d-lg-none">
+			<div>
+				<nav class="d-none align-items-center justify-content-between">
+					<button type="button" class="bar__btn"><i class="fa-solid fa-bars"></i></button>
+					<div class="header-search-div">
+						<form action="#" class="w-100">
+							<input id="searchInput1" type="text" name="search" placeholder="מצאו את הרכב המתאים לכם במחיר הזול בישראל" required />
+							<button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+						</form>
+						<!-- Suggestions Dropdown -->
+						<ul id="searchSuggestions1" class="suggestion-box" style="display: none; position: absolute; top: 100%; left: 0; right: 0; background: white; z-index: 10; border: 1px solid #ccc; list-style: none; margin: 0; padding: 0">
+							<!-- Suggestions will be dynamically added here -->
+						</ul>
+					</div>
+					<div class="sm__header__logo d-flex align-items-center">
+						<a href="index.html"><img src="assets/images/logo/logo.png" alt="logo" /></a>
+					</div>
+				</nav>
+				<!-- modal-input-area -->
+				<div class="modal-input-area">
+					<form action="#">
+						<div class="row g-0">
+							<div class="col-lg-6 position-relative">
+								<div class="input__btns__div text-start d-flex gap-2 gap-sm-4 justify-content-end align-items-center">
+									<button type="button" class="btn-shape">יעוץ חינם <i class="fa-solid fa-phone"></i></button>
+									<button class="btn-shape" type="button" data-bs-toggle="modal" data-bs-target="#detailsModal">צרו איתי קשר</button>
+									<button class="btn-shape" type="button">נסיעת מבחן</button>
+								</div>
+
+								<button type="button" class="whatsapp__image__btn">
+									<img src="assets/images/img/whatsapp.png" alt="image" />
+									<span>1</span>
+								</button>
+							</div>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+
+		<!-- sidebar -->
+		<div class="sidebar">
+			<div class="inr-sidebar position-relative">
+				<button type="button" class="close__btn"><i class="fa-solid fa-xmark-large"></i></button>
+				<ul class="pt-4 pb-3">
+					<li>
+						<a href="#" class="text-black pb-4 pe-3">יצירת קשר</a>
+					</li>
+					<li>
+						<a href="#" class="text-black pb-4 pe-3">התראת מבצעים</a>
+					</li>
+					<li>
+						<a href="#" class="text-black pb-4 pe-3">הצעות מוזלות</a>
+					</li>
+					<li>
+						<a href="#" class="text-black pb-4 pe-3">נסיעת מבחן</a>
+					</li>
+					<li>
+						<a href="#" class="text-black pb-4 pe-3">אודות</a>
+					</li>
+					<li>
+						<a href="#" class="text-black pb-4 pe-3">סוכנויות רכב</a>
+					</li>
+					<li>
+						<a href="#" class="text-black pb-4 pe-3">הצטרפו למאגר ספקי הרכב</a>
+					</li>
+					<li class="d-flex align-items-center justify-content-between">
+						<a href="#" class="text-black pb-4 pe-3">שתפו עם חברים</a>
+						<a href="#" class="text-xl text-gray pb-4 pe-3"><i class="fa-solid fa-share-nodes"></i></a>
+					</li>
+					<li class="d-flex align-items-center justify-content-between">
+						<a href="#" class="text-black pb-4 pe-3">עקבו אחרינו</a>
+						<a href="#" class="text-xl text-gray pb-4 pe-3"><i class="fa-brands fa-facebook-f"></i></a>
+						<a href="#" class="text-xl text-gray pb-4 pe-3"><i class="fa-brands fa-instagram"></i></a>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<main>
+			<article>
+				<section class="mazda-area" style="margin-top: 50px !important">
+					<div class="page-content-wrapper">
+						<div class="row">
+							<div class="col-lg-12 order-1 order-lg-0">
+								<div class="mazda__content__area">
+									<div class="d-flex gap-2 gap-md-4 align-items-end flex-wrap">
+										<ul class="brodcamp-area d-flex" style="margin-bottom: 0 !important">
+											<li>
+												<a href="#" class="text-base-sm hover_underline red-colour">ראשי</a>
+												<span class="px-1"> &gt; </span>
+											</li>
+											<li>
+												<a href="#" class="text-base-sm text-black hover_underline"> סוכנויות רכב</a>
+											</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="contact-area mt-4">
+					<div class="container page-content-wrapper">
+						<h1 class="f-16 mb-3">סוכנויות רכב</h1>
+						<p class="mb-4">
+							אתר קארפיינד מספק מידע על מאות סוכנויות רכב וחברות ליסינג בישראל, הנמצאות ב 47 ערים ויישובים. להלן רשימה לדוגמא של סוכנויות רכב וחברות ליסינג בישראל.
+							<br />
+							ליסינג - שיטת מימון לרכישת רכב המאפשרת לקנות רכב מבלי לשלם עבורו את כל התשלום במזומן בעת הרכישה.
+						</p>
+						<p class="mb-4">
+							ליסינג פרטי - קניית רכב באמצעות הלוואה דרך חברת ליסינג, מתאימה למעוניינים ברכישת רכב המתקשים בגיוס הון לרכישה בתשלום אחד. תהליך קניית רכב בליסינג פרטי כולל שני שלבים תחילה הלקוח משלם סכום ראשוני ואת יתרת החוב משלם בתשלומים או להיפך. בתום התשלומים הלקוח זכאי לבחור אם לרכוש את הרכב תמורת תשלום נוסף. הלקוח אחראי על הנושא התפעולי כולל טסט, ביטוח תיקונים ועוד. המחירים של ליסינג פרטי משתנים בהתאם לדגם הרכב ושנת הייצור לצד פרמטרים נוספים כמו גיל הנהג, וותק הנהג על הכביש ומספר הנהגים.
+						</p>
+						<p class="mb-4">
+							ליסינג תפעולי - לרוב מבוצע דרך מקום העבודה של העובד. כאשר העובד מקבל רכב כחלק מתנאי ההעסקה במקום העבודה, יידרש לבחור רכב מתוך מבחר של רכבים. לאחר הבחירה העובד יקבל את הרכב באופן מיידי מבלי לשלם תשלומי מקדמה. בסוף תקופת העסקה, מוחזר הרכב לחברת הליסינג. בליסינג תפעולי בעלות הרכב היא של הסוכנות, התשלום החודשי עשוי להיות גבוה מהסיבה שהוא מגלם את ההוצאות שהנהג פטור מהן לדוגמה: טסט שנתי, ביטוח ולרוב גם עלויות דלק. חשוב להבהיר כי בסוף תקופת המימון הרכב חוזר לבעלות הסוכנות ולכן ליסינג
+							תפעולי הוא פתרון זמני ולמעשה לא מדובר בקניית רכב.
+						</p>
+					</div>
+				</section>
+
+				<!-- 
+            --------------------------
+            footer-area start here
+            --------------------------
+            -->
+
+				<footer class="footer-area mt-4">
+					<div class="container">
+						<div class="row">
+							<div class="col-lg-2 col-md-2">
+								<div class="footer-right">
+									<ul>
+										<li><a href="" class="text-black mb-2">אודות</a></li>
+										<li><a href="" class="text-black mb-2">יצירת קשר</a></li>
+										<li><a href="" class="text-black mb-2">חדשות רכב</a></li>
+										<li><a href="" class="text-black mb-2">סוכנויות רכב</a></li>
+										<li><a href="" class="text-black mb-2">השוואת רכבים</a></li>
+									</ul>
+								</div>
+							</div>
+							<div class="col-lg-7 col-md-7">
+								<div class="footer-center my-4 my-md-0 py-2 py-md-0">
+									<h4 class="f-16 mb-3">הייחוד של קארפיינד: אתר עסקות הרכב הגדול בישראל</h4>
+									<ul class="f-14">
+										<li class="mb-1"><i class="fa-solid fa-check text-black mx-1"></i> הכי הרבה עסקות: חדש, משומש, 0 ק״מ, יבוא מקביל...</li>
+										<li class="mb-1"><i class="fa-solid fa-check text-black mx-1"></i> השוואת עסקות רכב הכי חכמה: יבואנים, סוכנויות ומגרשים</li>
+										<li class="mb-1"><i class="fa-solid fa-check text-black mx-1"></i> מאתר את הרכב המתאים לכם במחיר המפורסם הזול בישראל</li>
+										<li class="mb-1"><i class="fa-solid fa-check text-black mx-1"></i> מייתר את הצורך להתמקח עם כל ספק - חוסך זמן ועצבים</li>
+										<li class="mb-1"><i class="fa-solid fa-check text-black mx-1"></i> חוויית קנייה ייחודית: חיפוש חכם בשפה טבעית AI, וידאו לכל רכב...</li>
+										<li class="mb-1"><i class="fa-solid fa-check text-black mx-1"></i> שירות וייעוץ אובייקטיבי, מגוון ובחינם - בטלפון ובצ׳אט</li>
+									</ul>
+								</div>
+							</div>
+							<div class="col-lg-3 col-md-3">
+								<div class="footer-right">
+									<h4 class="f-16 mb-3">דגמים פופולריים</h4>
+									<p>
+										20 דגמים בלי סאב עם <br />
+										הכי הרבה סוכנויות. <br />
+										לחיצה לעמוד הדגם
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</footer>
+				<!-- 
+            --------------------------
+            footer-area end here
+            --------------------------
+            -->
+
+				<!-- for whatsapp button -->
+				<div class="whatsapp__btn__area d-block d-md-none">
+					<div class="d-flex align-items-center justify-content-between">
+						<button type="button" class="whatsapp__image__btn">
+							<img src="assets/images/img/whatsapp.png" alt="image" />
+							<span>1</span>
+						</button>
+						<button type="button" class="whatsapp__image__btn">
+							<img src="assets/images/img/whatsapp.webp" alt="image" />
+						</button>
+					</div>
+				</div>
+			</article>
+		</main>
+
+		<!-- Favourites - Modal -->
+		<div class="modal fade" id="favouritesModal" tabindex="-1">
+			<div class="modal-dialog modal-dialog-centered">
+				<div class="modal-content">
+					<div class="modal-body">
+						<small class="text-sm">לחיצה על כפתור ה-♥ ליד רכב - תשמור את הרכב במועדפים</small>
+						<br />
+						<div class="text-center mt-4">
+							<button class="btn-shape me-3" type="button" data-bs-dismiss="modal">סגור</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Details - Modal -->
+		<div class="modal fade details__modal" id="detailsModal" tabindex="-1">
+			<div class="modal-dialog modal-dialog-centered">
+				<div class="modal-content">
+					<div class="modal-body">
+						<button type="button" class="modal__close__btn" data-bs-dismiss="modal"><img src="assets/images/icons/close-white.svg" alt="icon" /></button>
+						<div class="details-modal-head">
+							<h2>לפרטים נוספים וייעוץ ממומחה</h2>
+							<h2>רכב - בחינם וללא התחייבות</h2>
+						</div>
+
+						<h4 class="red-colour call__text text-center d-none d-md-block">
+							התקשרו עכשיו
+							<a class="red-colour" href="tel:+03-524-5241">03-524-5241</a>
+							<span><i class="fa-solid fa-phone"></i></span>
+						</h4>
+
+						<div class="d-block d-md-none text-center">
+							<a href="#" class="btn-shape btn-shape2"> התקשרו עכשיו <i class="fa-solid fa-phone me-1"></i></a>
+						</div>
+
+						<h5 class="text-lg text-center details__content">או השאירו פרטים ונחזור אליכם בהקדם</h5>
+
+						<div class="input__btns__div">
+							<form action="#">
+								<input class="w-100" type="text" name="first_name" placeholder="שם" required />
+								<input class="w-100" type="text" name="last_name" placeholder="טלפון" required />
+								<div style="min-height: 36px">
+									<select name="select-elad" title="select-elad" class="select-big" style="display: none">
+										<option value="">אלעד</option>
+										<option value="1">אום אל-פחם</option>
+										<option value="2">אופקים</option>
+										<option value="3">אור יהודה</option>
+										<option value="4">אור עקיבא</option>
+										<option value="5">אילת</option>
+										<option value="6">אלעד</option>
+										<option value="7">אריאל</option>
+										<option value="8">אשדוד</option>
+									</select>
+									<div class="nice-select select-big bg-grey w-full font-normal" tabindex="0">
+										<span class="current">אלעד</span>
+										<ul class="list">
+											<li data-value="" class="option selected focus">אלעד</li>
+											<li data-value="1" class="option">אום אל-פחם</li>
+											<li data-value="2" class="option">אופקים</li>
+											<li data-value="3" class="option">אור יהודה</li>
+											<li data-value="4" class="option">אור עקיבא</li>
+											<li data-value="5" class="option">אילת</li>
+											<li data-value="6" class="option">אלעד</li>
+											<li data-value="7" class="option">אריאל</li>
+											<li data-value="8" class="option">אשדוד</li>
+										</ul>
+									</div>
+								</div>
+								<div class="text-center mt-4 pt-3 mb-2">
+									<button type="submit" class="btn-shape">צרו איתי קשר</button>
+								</div>
+							</form>
+						</div>
+
+						<div class="details-modal-head pb-3">
+							<h2>מתלבטים איזה רכב לקנות?</h2>
+						</div>
+						<h5 class="text-base text-center details__content pt-0 pb-1">התייעצו חינם עם מומחי הרכב שלנו למציאת</h5>
+						<h5 class="text-base text-center details__content pt-0">הרכב שמתאים לכם בעסקה המשתלמת ביותר</h5>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Scroll to Back Button -->
+		<button class="scrollToTopBtn"><i class="fa-light fa-angles-up"></i></button>
+
+		<!-- Bootstrap - Js -->
+		<script src="assets/js/bootstrap.js"></script>
+
+		<!-- Jquery - Js -->
+		<script src="assets/js/jquery.js"></script>
+
+		<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+
+		<!-- Nice - Select - Js -->
+		<script src="assets/js/jquery.nice-select.min.js"></script>
+
+		<!-- Scripts - Js -->
+		<script src="assets/js/scripts.js"></script>
+
+		<!-- Wow - min - Js -->
+		<script src="assets/js/wow.min.js"></script>
+
+		<!-- Owl - Carousel - Js -->
+		<script src="assets/js/owl.carousel.min.js"></script>
+
+		<script>
+			//At the document ready event
+			$(function () {
+				new WOW().init();
+			});
+
+			//also at the window load event
+			$(window).on("load", function () {
+				new WOW().init();
+			});
+		</script>
+
+		<script>
+			$(function () {
+				$("#price-range").slider({
+					range: true,
+					min: 50000,
+					max: 300000,
+					values: [65000, 282300],
+					slide: function (event, ui) {
+						$("#min-price").text("₪" + ui.values[0].toLocaleString());
+						$("#max-price").text("₪" + ui.values[1].toLocaleString());
+					},
+				});
+			});
+		</script>
+
+		<script>
+			$(document).ready(function () {
+				$(".tabs__content").hide();
+				$(".tabs__content:first").show();
+				$(".tabs__ul li").click(function () {
+					$(".tabs__ul li").removeClass("active");
+					$(this).addClass("active");
+
+					var index = $(this).index();
+					$(".tabs__content").hide();
+					$(".tabs__content").eq(index).show();
+				});
+			});
+		</script>
+
+		<script>
+			$(document).ready(function () {
+				$(".bar__btn").click(function () {
+					$(".sidebar").toggleClass("active");
+				});
+
+				$(".close__btn").click(function () {
+					$(".sidebar").removeClass("active");
+				});
+			});
+		</script>
+
+		<script>
+			$(document).ready(function () {
+				$(".product__image__area img").click(function () {
+					var imgSrc = $(this).attr("src");
+					$(".showing__car__div img").attr("src", imgSrc);
+				});
+			});
+		</script>
+				<!-- search bar x btn script -->
+		<script>
+			const searchInput = document.getElementById("searchInput");
+			const clearBtn = document.getElementById("clearBtn");
+
+			// Hidden initially
+			clearBtn.style.display = "none";
+
+			// Show 'X' only if input has at least 1 character
+			searchInput.addEventListener("input", () => {
+				if (searchInput.value.trim().length >= 1) {
+					clearBtn.style.display = "block";
+				} else {
+					clearBtn.style.display = "none";
+				}
+			});
+
+			// Clear input when 'X' clicked
+			clearBtn.addEventListener("click", () => {
+				searchInput.value = "";
+				clearBtn.style.display = "none";
+				searchInput.focus();
+			});
+		</script>
+	</body>
+</html>
